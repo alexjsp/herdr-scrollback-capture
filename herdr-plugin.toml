@@ -1,0 +1,18 @@
+id = "alexjsp.scrollback-capture"
+name = "Scrollback Capture"
+version = "0.1.0"
+min_herdr_version = "0.7.0"
+description = "Capture the focused pane's scrollback and save it as an HTML or text file."
+platforms = ["macos", "linux"]
+
+[[actions]]
+id = "capture"
+title = "Save scrollback as HTML"
+contexts = ["pane", "tab", "workspace"]
+command = ["sh", "dump-scrollback.sh", "html"]
+
+[[actions]]
+id = "capture-text"
+title = "Save scrollback as text"
+contexts = ["pane", "tab", "workspace"]
+command = ["sh", "dump-scrollback.sh", "text"]

@@ -1,0 +1,24 @@
+# Scrollback Capture — example config
+#
+# Copy this to the plugin's config dir as a file named `config`:
+#
+#   cp config.example "$(herdr plugin config-dir alexjsp.scrollback-capture)/config"
+#
+# Format is `key = value`. Quote values with spaces. Lines starting with # are
+# ignored. This is a data file, not shell — it can only set the keys below.
+
+# Where captures are saved (default: ~/Desktop).
+# A leading ~ and $HOME / ${HOME} are expanded to your home directory.
+#output_dir="$HOME/Desktop"
+
+# Filename template, without the .html/.txt extension
+# (default: "{workspace} %Y-%m-%d at %H-%M-%S").
+# Any strftime placeholder works (%Y %m %d %H %M %S ...).
+# {workspace} and {tab} expand to the focused workspace / tab label.
+#name_template="term %Y-%m-%d at %H-%M-%S"
+
+# HTML color theme: auto | dark | light (default: auto).
+# auto detects from the terminal: COLORFGBG if exported, else Ghostty's resolved
+# background color, else dark. Set dark/light explicitly to skip detection (e.g.
+# on a terminal auto can't probe).
+#theme=light
